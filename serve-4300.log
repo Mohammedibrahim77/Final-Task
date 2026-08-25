@@ -1,0 +1,546 @@
+[33m>[39m Building...
+[32m√[39m Building...
+Application bundle generation failed. [7.927 seconds] - 2026-08-23T10:40:52.211Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG8004: No pipe found with name 'slice'.
+To fix this, import the "SlicePipe" class from "@angular/common" and add it to the "imports" array of the component.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/components/project-card/project-card.component.ts:5:688:
+[37m      5 │ ...ondary">{{project.description [32m| sli[37mce:0:100}}...</p><div class="...
+        ╵                                  [32m~~~~~[0m
+
+[39m[22m
+Watch mode enabled. Watching for file changes...
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m        [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m       [2m | [22m[36m282.07 kB[39m[2m | [22m
+[32mscripts.js[39m         [2m | [22m[2mscripts[22m      [2m | [22m[36m107.73 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m         [2m | [22m[36m102.55 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m    [2m | [22m [36m95 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m[2m | [22m[1m492.44 kB[22m
+
+Application bundle generation complete. [3.938 seconds] - 2026-08-23T10:41:39.979Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m4300[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.54 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.483 seconds] - 2026-08-23T10:59:57.665Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.54 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.397 seconds] - 2026-08-23T10:59:59.066Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.54 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.212 seconds] - 2026-08-23T11:00:00.869Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.54 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.246 seconds] - 2026-08-23T11:00:02.826Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.55 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.329 seconds] - 2026-08-23T11:00:07.443Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.55 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.143 seconds] - 2026-08-23T11:00:27.639Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.55 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.218 seconds] - 2026-08-23T11:00:32.568Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.56 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.168 seconds] - 2026-08-23T11:00:35.433Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m        [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m       [2m | [22m[36m282.07 kB[39m[2m | [22m
+[32mscripts.js[39m         [2m | [22m[2mscripts[22m      [2m | [22m[36m107.73 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m         [2m | [22m[36m102.56 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m    [2m | [22m [36m95 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m[2m | [22m[1m492.45 kB[22m
+
+Application bundle generation complete. [0.141 seconds] - 2026-08-23T11:00:41.815Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.55 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.225 seconds] - 2026-08-23T11:01:14.859Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.55 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.137 seconds] - 2026-08-23T11:01:17.402Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.55 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.408 seconds] - 2026-08-23T11:01:21.205Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.56 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.216 seconds] - 2026-08-23T11:01:24.141Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.56 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.380 seconds] - 2026-08-23T11:01:25.963Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m        [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m       [2m | [22m[36m282.07 kB[39m[2m | [22m
+[32mscripts.js[39m         [2m | [22m[2mscripts[22m      [2m | [22m[36m107.73 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m         [2m | [22m[36m102.56 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m    [2m | [22m [36m95 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m[2m | [22m[1m492.46 kB[22m
+
+Application bundle generation complete. [0.445 seconds] - 2026-08-23T11:01:53.686Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.56 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.441 seconds] - 2026-08-23T11:12:47.687Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+
+No output file changes.
+
+Application bundle generation complete. [0.005 seconds] - 2026-08-23T11:18:58.452Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.57 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.552 seconds] - 2026-08-23T11:19:23.210Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+
+No output file changes.
+
+Application bundle generation complete. [0.008 seconds] - 2026-08-23T11:21:58.726Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.57 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.323 seconds] - 2026-08-23T11:22:18.112Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.76 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.220 seconds] - 2026-08-23T11:33:01.555Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.74 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.273 seconds] - 2026-08-23T11:33:27.082Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.75 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.447 seconds] - 2026-08-23T11:33:34.654Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.74 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.415 seconds] - 2026-08-23T11:33:40.823Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.75 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.358 seconds] - 2026-08-23T11:33:42.940Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m        [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m       [2m | [22m[36m282.07 kB[39m[2m | [22m
+[32mscripts.js[39m         [2m | [22m[2mscripts[22m      [2m | [22m[36m107.73 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m         [2m | [22m[36m102.75 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m    [2m | [22m [36m95 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m[2m | [22m[1m492.64 kB[22m
+
+Application bundle generation complete. [0.290 seconds] - 2026-08-23T11:33:59.712Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.71 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.311 seconds] - 2026-08-23T11:34:59.364Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m[36m102.76 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.561 seconds] - 2026-08-23T11:35:00.660Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m        [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m       [2m | [22m[36m282.07 kB[39m[2m | [22m
+[32mscripts.js[39m         [2m | [22m[2mscripts[22m      [2m | [22m[36m107.73 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m         [2m | [22m[36m102.76 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m    [2m | [22m [36m95 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m[2m | [22m[1m492.65 kB[22m
+
+Application bundle generation complete. [0.467 seconds] - 2026-08-23T11:35:01.970Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+Application bundle generation failed. [0.507 seconds] - 2026-08-23T12:34:20.075Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG1010: 'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/components/navbar/navbar.component.ts:9:42:
+[37m      9 │   imports: [RouterLink, RouterLinkActive, [32mNgIf[37m],
+        ╵                                           [32m~~~~[0m
+
+  Unknown reference.
+
+    src/app/components/navbar/navbar.component.ts:9:42:
+[37m      9 │   imports: [RouterLink, RouterLinkActive, [32mNgIf[37m],
+        ╵                                           [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'NgIf'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/components/navbar/navbar.component.ts:9:42:
+[37m      9 │   imports: [RouterLink, RouterLinkActive, [32mNgIf[37m],
+        ╵                                           [32m~~~~[0m
+
+[39m[22m
+[33m>[39m Changes detected. Rebuilding...
+[32m√[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m        [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m       [2m | [22m[36m282.07 kB[39m[2m | [22m
+[32mscripts.js[39m         [2m | [22m[2mscripts[22m      [2m | [22m[36m107.73 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m         [2m | [22m[36m102.76 kB[39m[2m | [22m
+[32mpolyfills.js[39m       [2m | [22m[2mpolyfills[22m    [2m | [22m [36m95 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m[2m | [22m[1m492.65 kB[22m
+
+Application bundle generation complete. [0.226 seconds] - 2026-08-23T12:34:24.114Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: NgIf is not used within the template of RegisterComponent[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/register/register.component.ts:10:45:
+[37m      10 │   imports: [ReactiveFormsModule, RouterLink, [32mNgIf[37m],
+         ╵                                              [32m~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).

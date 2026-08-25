@@ -1,0 +1,15 @@
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <div class="container"><a class="navbar-brand fw-bold fs-4" routerLink="/"><span class="brand-mark">&lt;/&gt;</span> Portfolio<span class="brand-dot">.</span></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+        <div id="mainNav" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                <li class="nav-item"><a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home</a></li>
+                <li class="nav-item"><a class="nav-link" routerLink="/projects" routerLinkActive="active">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" routerLink="/contact" routerLinkActive="active">Contact</a></li>
+                <li class="nav-item" *ngIf="auth.isLoggedIn()"><a class="nav-link" routerLink="/dashboard" routerLinkActive="active">Dashboard</a></li>
+                <li class="nav-item ms-lg-2" *ngIf="!auth.isLoggedIn()"><a class="btn btn-outline-light btn-sm px-3" routerLink="/login">Login</a></li>
+                <li class="nav-item ms-lg-2" *ngIf="!auth.isLoggedIn()"><a class="btn btn-primary btn-sm px-3" routerLink="/register">Register</a></li>
+                <li class="nav-item ms-lg-2" *ngIf="auth.isLoggedIn()"><button class="btn btn-outline-light btn-sm px-3" (click)="logout()">Logout</button></li>
+            </ul>
+        </div>
+    </div>
+</nav>

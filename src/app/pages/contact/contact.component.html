@@ -1,0 +1,37 @@
+<section class="page-header">
+  <div class="container">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a routerLink="/">Home</a></li><li class="breadcrumb-item active">Contact</li></ol></nav>
+    <h1 class="display-4 fw-bold">Let's Work Together</h1>
+    <p class="lead text-secondary">Have a project in mind? Send me a message.</p>
+  </div>
+</section>
+
+<section class="container section-padding">
+  <div class="row justify-content-center g-5">
+    <div class="col-lg-4">
+      <div class="sticky-lg-top" style="top:100px">
+        <span class="eyebrow">CONTACT</span>
+        <h2 class="fw-bold mt-2">Tell me about your idea.</h2>
+        <p class="text-secondary">I’m always interested in discussing new projects, creative ideas and opportunities.</p>
+        <div class="list-group mt-4">
+          <div class="list-group-item border-0 px-0"><strong>Email</strong><br><span class="text-secondary">hello@devfolio.dev</span></div>
+          <div class="list-group-item border-0 px-0"><strong>Location</strong><br><span class="text-secondary">Available Worldwide</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-7">
+      <div class="card border-0 shadow-sm p-4 p-md-5">
+        <div class="alert alert-success" *ngIf="sent">Your message was sent successfully!</div>
+        <form [formGroup]="contactForm" (ngSubmit)="submit()" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6"><label class="form-label">Name</label><input class="form-control" formControlName="name" [class.is-invalid]="contactForm.controls.name.touched && contactForm.controls.name.invalid"><div class="invalid-feedback">Please enter your name.</div></div>
+            <div class="col-md-6"><label class="form-label">Email</label><input class="form-control" type="email" formControlName="email" [class.is-invalid]="contactForm.controls.email.touched && contactForm.controls.email.invalid"><div class="invalid-feedback">Enter a valid email.</div></div>
+            <div class="col-12"><label class="form-label">Subject</label><input class="form-control" formControlName="subject" [class.is-invalid]="contactForm.controls.subject.touched && contactForm.controls.subject.invalid"><div class="invalid-feedback">Subject is required.</div></div>
+            <div class="col-12"><label class="form-label">Message</label><textarea rows="6" class="form-control" formControlName="message" [class.is-invalid]="contactForm.controls.message.touched && contactForm.controls.message.invalid"></textarea><div class="invalid-feedback">Message must contain at least 10 characters.</div></div>
+            <div class="col-12"><button class="btn btn-primary btn-lg w-100" type="submit">Send Message →</button></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

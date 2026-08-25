@@ -1,0 +1,18 @@
+<section class="auth-page">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-7 col-lg-5">
+        <div class="card auth-card border-0 shadow-lg p-4 p-md-5">
+          <div class="text-center mb-4"><div class="brand-mark auth-logo">&lt;/&gt;</div><h1 class="fw-bold mt-3">Welcome back</h1><p class="text-secondary">Sign in to access your dashboard.</p></div>
+          <div class="alert alert-danger" *ngIf="error">Unable to sign in. Please check your details.</div>
+          <form [formGroup]="form" (ngSubmit)="submit()">
+            <label class="form-label">Email</label><input class="form-control mb-3" type="email" formControlName="email" placeholder="you@example.com" [class.is-invalid]="form.controls.email.touched && form.controls.email.invalid"><div class="invalid-feedback mb-2">Enter a valid email.</div>
+            <label class="form-label">Password</label><input class="form-control mb-4" type="password" formControlName="password" placeholder="Minimum 6 characters" [class.is-invalid]="form.controls.password.touched && form.controls.password.invalid"><div class="invalid-feedback mb-2">Password must be at least 6 characters.</div>
+            <button class="btn btn-primary btn-lg w-100">Login</button>
+          </form>
+          <p class="text-center text-secondary mt-4 mb-0">Don't have an account? <a routerLink="/register">Create one</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

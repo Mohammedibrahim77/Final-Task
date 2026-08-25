@@ -1,0 +1,19 @@
+<section class="auth-page">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-5">
+        <div class="card auth-card border-0 shadow-lg p-4 p-md-5">
+          <div class="text-center mb-4"><div class="brand-mark auth-logo">&lt;/&gt;</div><h1 class="fw-bold mt-3">Create account</h1><p class="text-secondary">Join the Protofolio workspace.</p></div>
+          <form [formGroup]="form" (ngSubmit)="submit()">
+            <label class="form-label">Full Name</label><input class="form-control mb-3" formControlName="name" placeholder="Your name" [class.is-invalid]="form.controls.name.touched && form.controls.name.invalid"><div class="invalid-feedback mb-2">Name is required.</div>
+            <label class="form-label">Email</label><input class="form-control mb-3" type="email" formControlName="email" placeholder="you@example.com" [class.is-invalid]="form.controls.email.touched && form.controls.email.invalid"><div class="invalid-feedback mb-2">Enter a valid email.</div>
+            <label class="form-label">Password</label><input class="form-control mb-3" type="password" formControlName="password" placeholder="Minimum 6 characters" [class.is-invalid]="form.controls.password.touched && form.controls.password.invalid"><div class="invalid-feedback mb-2">Password must be at least 6 characters.</div>
+            <div class="form-check mb-4"><input class="form-check-input" type="checkbox" formControlName="terms" id="terms"><label class="form-check-label" for="terms">I agree to the terms and conditions.</label></div>
+            <button class="btn btn-primary btn-lg w-100">Create Account</button>
+          </form>
+          <p class="text-center text-secondary mt-4 mb-0">Already have an account? <a routerLink="/login">Login</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

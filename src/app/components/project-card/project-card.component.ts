@@ -1,0 +1,6 @@
+import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import { SlicePipe } from '@angular/common';
+import { Project } from '../../models/project';
+@Component({ selector:'app-project-card', standalone:true, imports:[RouterLink, SlicePipe], template:`<article class="card project-card h-100 overflow-hidden"><div class="project-image-wrap"><img [src]="project.image" [alt]="project.title" class="card-img-top project-img"><span class="project-number">0{{project.id}}</span></div><div class="card-body p-4"><div class="d-flex justify-content-between align-items-center mb-3"><span class="badge text-bg-primary">{{project.category}}</span><button class="btn btn-sm btn-link favorite-btn" (click)="favorite.emit(project)">★</button></div><h5 class="card-title fw-bold">{{project.title}}</h5><p class="card-text text-secondary">{{project.description | slice:0:100}}...</p><div class="mb-3">@for (tech of project.technologies; track tech) {<span class="badge tech-badge me-1 mb-1">{{tech}}</span>}</div><a class="btn btn-dark w-100" [routerLink]="['/projects', project.id]">View Project →</a></div></article>` })
+export class ProjectCardComponent { @Input({required:true}) project!: Project; @Output() favorite = new EventEmitter<Project>(); }

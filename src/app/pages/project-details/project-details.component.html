@@ -1,0 +1,39 @@
+<section class="page-header">
+  <div class="container">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a routerLink="/">Home</a></li><li class="breadcrumb-item"><a routerLink="/projects">Projects</a></li><li class="breadcrumb-item active">Details</li></ol></nav>
+    <h1 class="display-5 fw-bold">Project Details</h1>
+  </div>
+</section>
+
+<section class="container section-padding">
+  @if (loading) {
+    <div class="text-center py-5"><div class="spinner-border"></div></div>
+  } @else if (project) {
+    <div class="row g-5">
+      <div class="col-lg-7"><img [src]="project.image" [alt]="project.title" class="img-fluid rounded-4 shadow"></div>
+      <div class="col-lg-5">
+        <span class="badge text-bg-primary mb-3">{{project.category}}</span>
+        <h2 class="display-6 fw-bold">{{project.title}}</h2>
+        <p class="text-secondary lead">{{project.description}}</p>
+        <div class="my-4">
+          @for (tech of project.technologies; track tech) { <span class="badge tech-badge me-2 mb-2">{{tech}}</span> }
+        </div>
+        <div class="d-flex gap-2">
+          <a [href]="project.demo" target="_blank" class="btn btn-primary">Live Demo ↗</a>
+          <a [href]="project.code" target="_blank" class="btn btn-outline-dark">Source Code ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion mt-5" id="detailsAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#overview">Project Overview</button></h2>
+        <div id="overview" class="accordion-collapse collapse show"><div class="accordion-body">This project demonstrates component-based development, responsive design, reusable UI patterns and API-driven content.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#features">Key Features</button></h2>
+        <div id="features" class="accordion-collapse collapse"><div class="accordion-body"><ul class="list-group list-group-flush"><li class="list-group-item">Responsive Bootstrap layout</li><li class="list-group-item">Angular routing</li><li class="list-group-item">REST API integration</li><li class="list-group-item">Reusable components</li></ul></div></div>
+      </div>
+    </div>
+  }
+</section>
